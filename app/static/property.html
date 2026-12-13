@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Property details · Lahore Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body class="detail-page">
+  <header class="market-header detail-header">
+    <a class="market-brand" href="/" aria-label="HOMESTEAD home"><span class="brand-symbol">H.</span><span>HOMESTEAD<small>LAHORE PROPERTY FINDER</small></span></a>
+    <nav class="market-nav"><span class="market-city"><i></i> PROPERTY DETAILS</span><a class="detail-nav-back" href="/?restore=1">← SEARCH RESULTS</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">☾</button></nav>
+  </header>
+  <main class="detail-main"><div class="detail-breadcrumb"><a href="/?restore=1">Discover</a><span>/</span><span>Property details</span></div>
+    <div id="detail-status" class="empty-state"><div class="empty-art">⌕</div><h3>Loading property details</h3><p>Fetching the listing information and photos from Zameen.</p></div>
+    <div id="detail-content" hidden></div>
+  </main>
+  <footer><span class="footer-brand">⌂ lahorefinder</span><span>Property information is sourced from Zameen. Verify details with the advertiser before making a decision.</span></footer>
+  <script src="/static/property.js"></script>
+</body>
+</html>

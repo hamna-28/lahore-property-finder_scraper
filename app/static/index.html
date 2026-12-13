@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e9"><meta name="description" content="Find houses, plots and apartments for sale across Lahore.">
+  <title>HOMESTEAD — Lahore Property Search</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/account-pages.css">
+</head>
+<body class="marketplace-page">
+  <header class="market-header">
+    <a class="market-brand" href="/" aria-label="Lahore property finder home"><span class="brand-symbol">H.</span><span>HOMESTEAD<small>LAHORE PROPERTY FINDER</small></span></a>
+    <nav class="market-nav"><a href="#search-panel">Discover</a><a href="#results-section">Properties</a><a href="/plans">Plans</a><a id="account-nav" href="/login">Sign in</a><a id="register-nav" href="/register">Register</a><a id="dashboard-nav" href="/dashboard" hidden>Dashboard</a><span class="market-city"><i></i> LAHORE, PK</span><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">☾</button></nav>
+  </header>
+  <main class="market-main">
+    <section class="editorial-hero">
+      <div class="hero-left"><div class="market-eyebrow"><span></span> A MORE CONSIDERED PROPERTY SEARCH</div><h1>Find a place<br>to <em>belong.</em></h1><p class="hero-intro">A clearer way to explore Lahore real estate. Discover homes, land and spaces that fit the way you want to live.</p><a class="hero-scroll" href="#search-panel">START EXPLORING <b>↓</b></a></div>
+      <div class="hero-right"><div class="hero-photo-art"><div class="art-sun"></div><div class="art-building art-building-back"></div><div class="art-building art-building-front"><span></span><span></span><span></span><span></span></div><div class="art-ground"></div><div class="art-label"><b>01 / LAHORE</b><span>Find your own corner of the city.</span></div></div><div class="hero-side-note">HOMES · PLOTS · APARTMENTS</div></div>
+      <div class="hero-index">01 <span></span> DISCOVER</div>
+    </section>
+    <section class="search-panel market-search" id="search-panel" aria-label="Property search filters">
+      <div class="market-search-head"><div><span class="market-overline">THE SEARCH</span><h2>What are you looking for?</h2></div><div class="search-location-mark"><span>⌖</span><div><b>LAHORE</b><small>PROPERTIES FOR SALE</small></div></div></div>
+      <form id="search-form"><div class="filters-grid market-filters">
+        <label class="field"><span class="field-label">PROPERTY TYPE</span><select id="category"><option value="">All property types</option><option value="House">House</option><option value="Flat">Flat / Apartment</option><option value="Plot">Residential Plot</option><option value="Commercial">Commercial</option><option value="Upper Portion">Upper Portion</option><option value="Lower Portion">Lower Portion</option><option value="Farm House">Farm House</option><option value="Room">Room</option></select></label>
+        <label class="field field-location"><span class="field-label">AREA OR SOCIETY</span><input id="place" type="text" list="lahore-places" placeholder="Search DHA, Gulberg, Bahria Town…" autocomplete="off"><datalist id="lahore-places"><option value="Lake City"><option value="DHA Defence"><option value="DHA Phase 6"><option value="Bahria Town"><option value="Johar Town"><option value="Gulberg"><option value="Model Town"><option value="Wapda Town"><option value="Valencia Town"><option value="Raiwind Road"><option value="Park View City"><option value="Askari"><option value="DHA Rahbar"><option value="Al Rehman Garden"><option value="Faisal Town"><option value="Iqbal Town"><option value="Cantt"><option value="Garden Town"><option value="Punjab Society"><option value="Lahore Smart City"></datalist></label>
+        <label class="field"><span class="field-label">MINIMUM BUDGET <small>PKR</small></span><input id="min-price" type="number" min="0" step="500000" placeholder="5,000,000"></label>
+        <label class="field"><span class="field-label">MAXIMUM BUDGET <small>PKR</small></span><input id="max-price" type="number" min="0" step="500000" placeholder="30,000,000"></label>
+        <label class="field"><span class="field-label">BEDROOMS</span><select id="bedrooms"><option value="">Any bedrooms</option><option value="1">1 bedroom</option><option value="2">2 bedrooms</option><option value="3">3 bedrooms</option><option value="4">4 bedrooms</option><option value="5">5 bedrooms</option><option value="6">6+ bedrooms</option></select></label>
+      </div><div class="market-search-bottom"><div class="search-note"><span class="note-icon">↗</span><span><b>Searching across Lahore</b><small>Up to 25 pages · 625 source listings</small></span></div><div class="action-buttons"><button type="reset" class="reset-btn">Reset</button><button type="submit" class="search-btn" id="search-btn"><span>Explore properties</span><b>↗</b></button></div></div></form>
+    </section>
+    <section class="results-section market-results" id="results-section"><div class="results-heading market-results-heading"><div><span class="market-overline">THE COLLECTION</span><h2 id="results-title">Properties worth a closer look<span>.</span></h2><p class="results-subtitle" id="results-summary">Thoughtfully gathered listings from across Lahore.</p></div><div class="results-tools"><span id="result-count"></span><button id="export-btn" class="export-btn" disabled>↓ &nbsp;Download Excel</button></div></div>
+      <div id="status" class="empty-state market-empty"><div class="empty-art">⌕</div><h3>Your next address is out there.</h3><p>Set your preferences above and explore available properties across Lahore.</p></div><div id="property-grid" class="property-grid"></div>
+    </section>
+  </main>
+  <footer class="market-footer"><a class="footer-brand" href="/">HOMESTEAD.</a><span>Listings sourced from Zameen.com. Confirm availability, pricing and details with the advertiser.</span><span class="footer-city">AN INDEPENDENT PROPERTY DISCOVERY TOOL · LAHORE</span></footer>
+  <script src="/static/account-nav.js"></script>
+  <script src="/static/app.js"></script>
+</body></html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e9">
+  <meta name="description" content="Explore Lahore Property Finder subscription plans.">
+  <title>Plans — HOMESTEAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/account-pages.css">
+</head>
+<body class="marketplace-page account-page">
+  <header class="market-header">
+    <a class="market-brand" href="/" aria-label="Lahore property finder home"><span class="brand-symbol">H.</span><span>HOMESTEAD<small>LAHORE PROPERTY FINDER</small></span></a>
+    <nav class="market-nav"><a href="/">Discover</a><a href="/plans" aria-current="page">Plans</a><a id="account-nav" href="/login">Sign in</a><a id="register-nav" href="/register">Register</a><a id="dashboard-nav" href="/dashboard" hidden>Dashboard</a><span class="market-city"><i></i> LAHORE, PK</span></nav>
+  </header>
+  <main class="account-page-main plans-page-main">
+    <section class="account-page-heading">
+      <span class="market-overline">SIMPLE SEARCH PLANS</span>
+      <h1>Choose how you explore.</h1>
+      <p class="account-page-intro">Every property search uses one credit. Your credit balance and plan expiry are always available on your dashboard.</p>
+    </section>
+    <p id="plans-message" class="account-page-message" role="status" aria-live="polite"></p>
+    <section id="current-plan-card" class="current-plan-card" hidden></section>
+    <section id="plans-list" class="plans-page-list" aria-live="polite"></section>
+    <p id="plans-auth-links" class="account-switch" hidden>Sign in or <a href="/register">create an account</a> to activate the free plan.</p>
+  </main>
+  <footer class="market-footer"><a class="footer-brand" href="/">HOMESTEAD.</a><span>One credit is used only when a property search succeeds.</span><span class="footer-city">AN INDEPENDENT PROPERTY DISCOVERY TOOL · LAHORE</span></footer>
+  <script src="/static/account-nav.js"></script><script src="/static/plans-page.js"></script>
+</body>
+</html>

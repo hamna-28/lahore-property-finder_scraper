@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Property photo unavailable">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8f1eb"/><stop offset="1" stop-color="#cbded1"/></linearGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><circle cx="730" cy="115" r="54" fill="#fff" opacity=".55"/>
+<path d="M0 420 210 270l130 95 140-150 230 205 190-120v260H0Z" fill="#b1cbb9"/>
+<path d="m285 345 165-145 165 145v150H285Z" fill="#fff"/><path d="M255 350 450 175l195 175" fill="none" stroke="#527d62" stroke-width="22" stroke-linejoin="round"/>
+<rect x="405" y="385" width="90" height="110" rx="5" fill="#7fa58c"/><rect x="325" y="365" width="55" height="55" rx="4" fill="#c4ded0"/><rect x="520" y="365" width="55" height="55" rx="4" fill="#c4ded0"/>
+<text x="450" y="535" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#456451">Property image unavailable</text></svg>
