@@ -414,7 +414,7 @@ Potential areas for future development:
 
 Developed as a full-stack Python web application combining property discovery, API integration, database management, authentication, and frontend development.
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/hamna-28
 
 ---
 
